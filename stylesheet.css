@@ -54,3 +54,24 @@ a:focus-visible, summary:focus-visible { outline: 2px solid #175a9c; outline-off
   .paper.with-image { grid-template-columns: 1fr; }
   .paper img { max-width: 155px; }
 }
+
+.affiliation-list { list-style: none; padding: 0; margin: 0; }
+.affiliation-list li {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr);
+  align-items: center;
+  gap: .6rem;
+  margin-bottom: .5rem;
+}
+.affiliation-list img { width: 58px; height: 34px; object-fit: contain; }
+.publication-placeholder { width: 100%; border: 1px dashed #aab4bb; }
+.news-toggle {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #175a9c;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.news-toggle:focus-visible { outline: 2px solid #175a9c; outline-offset: 3px; }
