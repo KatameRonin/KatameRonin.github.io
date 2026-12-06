@@ -37,3 +37,20 @@ details[open] > summary { margin-bottom: .65rem; }
   .entry { grid-template-columns: minmax(0, 1fr); }
   .figure { width: min(100%, 155px); }
 }
+
+a { color: #175a9c; text-underline-offset: .15em; }
+a:focus-visible, summary:focus-visible { outline: 2px solid #175a9c; outline-offset: 3px; }
+.profile-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem .85rem; }
+.portrait { height: auto; object-fit: cover; }
+.paper { margin: 1rem 0 1.25rem; }
+.paper.with-image { display: grid; gap: 1rem; grid-template-columns: 155px minmax(0, 1fr); }
+.paper img { width: 100%; height: auto; }
+.paper h3 a { text-decoration: none; }
+.paper h3 a:hover { text-decoration: underline; }
+.venue, .news time { font-size: .9rem; }
+.news time { font-weight: 600; }
+.news li p { margin: .15rem 0 .7rem; }
+@media (max-width: 480px) {
+  .paper.with-image { grid-template-columns: 1fr; }
+  .paper img { max-width: 155px; }
+}
