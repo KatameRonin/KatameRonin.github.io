@@ -1,4 +1,0 @@
-User-agent: *
-Disallow:
-
-Sitemap: https://KatameRonin.github.io/sitemap.xml
